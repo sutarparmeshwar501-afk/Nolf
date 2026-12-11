@@ -27,3 +27,4 @@
 # Local upgrade backups
 *.before-security-upgrade
 *.before-*
+.vercel
