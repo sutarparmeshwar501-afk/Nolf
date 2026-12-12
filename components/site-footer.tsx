@@ -5,7 +5,7 @@ const groups = [
     title: "Company",
     links: [
       { label: "About Nolf", href: "/about" },
-      { label: "Leadership", href: "/leadership" },
+      { label: "Founder", href: "/parmeshwar/" },
       { label: "Technology", href: "/technology" },
       { label: "Newsroom", href: "/newsroom" },
       { label: "Careers", href: "/careers" },
